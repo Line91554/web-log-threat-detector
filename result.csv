@@ -1,0 +1,11 @@
+﻿severity,event_type,ip,time,method,url,status,user_agent,reason
+HIGH,DIRECTORY_TRAVERSAL,203.0.113.55,01/Jun/2026:10:33:10 +0900,GET,/../../../../etc/passwd,403,curl/8.0,Matched pattern: \.\./
+MEDIUM,SUSPICIOUS_USER_AGENT,203.0.113.55,01/Jun/2026:10:33:10 +0900,GET,/../../../../etc/passwd,403,curl/8.0,Suspicious User-Agent: curl
+MEDIUM,XSS,192.0.2.44,01/Jun/2026:10:34:11 +0900,GET,/search?q=<script>alert(1)</script>,403,Mozilla/5.0,Matched pattern: <script
+MEDIUM,SUSPICIOUS_USER_AGENT,203.0.113.55,01/Jun/2026:10:36:10 +0900,GET,/admin,404,curl/8.0,Suspicious User-Agent: curl
+MEDIUM,SUSPICIOUS_USER_AGENT,203.0.113.55,01/Jun/2026:10:36:12 +0900,GET,/wp-admin,404,curl/8.0,Suspicious User-Agent: curl
+MEDIUM,SUSPICIOUS_USER_AGENT,203.0.113.55,01/Jun/2026:10:36:15 +0900,GET,/phpmyadmin,404,curl/8.0,Suspicious User-Agent: curl
+MEDIUM,SUSPICIOUS_USER_AGENT,192.0.2.99,01/Jun/2026:10:37:00 +0900,GET,/login?user=admin&pass=test,401,python-requests/2.31,Suspicious User-Agent: python-requests
+MEDIUM,SUSPICIOUS_USER_AGENT,192.0.2.99,01/Jun/2026:10:37:05 +0900,GET,/login?user=admin&pass=1234,401,python-requests/2.31,Suspicious User-Agent: python-requests
+MEDIUM,SUSPICIOUS_USER_AGENT,198.51.100.88,01/Jun/2026:10:38:00 +0900,GET,/board?id=1,403,sqlmap/1.7,Suspicious User-Agent: sqlmap
+MEDIUM,REPEATED_404,203.0.113.55,-,-,-,404,-,404 response repeated 3 times from same IP
